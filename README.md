@@ -22,8 +22,8 @@
 
 ## 目录
 
-- `report/班级-学号-姓名-作业1.docx`：课程模板版 Word 报告，共 4 页
-- `report/班级-学号-姓名-作业1.pdf`：便于预览的 PDF 版
+- `report/f250118-f25015214-余文婷-作业1.docx`：课程模板版 Word 报告，共 4 页
+- `report/f250118-f25015214-余文婷-作业1.pdf`：便于预览的 PDF 版
 - `scan-results/scancode-commons-lang.json`：完整、结构化的 ScanCode 原始结果
 - `scan-results/scancode-commons-lang.html`：ScanCode HTML 浏览报告
 
@@ -46,4 +46,5 @@ scancode.bat --license --copyright --package --info --classify --summary -n 2 \
 
 - [Apache Commons Lang](https://github.com/apache/commons-lang)
 - [ScanCode Toolkit](https://github.com/aboutcode-org/scancode-toolkit)
+
 

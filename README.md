@@ -38,13 +38,10 @@ scancode.bat --license --copyright --package --info --classify --summary -n 2 \
   --html scancode-commons-lang.html commons-lang-scan
 ```
 
-## 提交前提醒
-
-报告封面的姓名、学号、班级目前保留为“待填写”，请在正式交作业前补充个人信息，并按老师要求修改文件名。
-
 ## 参考
 
 - [Apache Commons Lang](https://github.com/apache/commons-lang)
 - [ScanCode Toolkit](https://github.com/aboutcode-org/scancode-toolkit)
+
 
 
